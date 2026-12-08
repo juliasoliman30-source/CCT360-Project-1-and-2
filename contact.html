@@ -6,8 +6,49 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
+
+    <main class="container">
+        <h1>Contact Julia</h1>
+        <p>Ask about my projects or get in touch to work together!</p>
+
+        <form class="row g-3" action="#" method="post">
+        <div class="form-field md:col-6">
+            <label for="contactFirstName" class="form-label">First name</label>
+            <input type="text" class="form-control" id="contactFirstName" name="firstName" autocomplete="given-name" required>
+        </div>
+        <div class="form-field md:col-6">
+            <label for="contactLastName" class="form-label">Last name</label>
+            <input type="text" class="form-control" id="contactLastName" name="lastName" autocomplete="family-name" required>
+        </div>
+        <div class="form-field md:col-6">
+            <label for="contactEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="contactEmail" name="email" placeholder="name@example.com" autocomplete="email" required>
+        </div>
+        <div class="form-field md:col-6">
+            <label for="contactTopic" class="form-label">Purpose of Contact</label>
+            <select class="form-control" id="contactTopic" name="topic">
+                <option selected>Choose one…</option>
+                <option value="project">Project Collaboration</option>
+                <option value="inquiry">Questions about my work</option>
+                <option value="chat">Just to chat</option>
+            </select>
+        </div>
+        <div class="form-field col-12">
+            <label for="contactMessage" class="form-label">Message</label>
+            <textarea class="form-control" id="contactMessage" name="message" rows="4"></textarea>
+        </div>
+        <div class="form-field col-12">
+            <input type="checkbox" id="contactConsent" name="consent" class="check" required>
+            <label for="contactConsent">I consent to being contacted about my message</label>
+        </div>
+        <div class="col-12">
+            <button class="btn-solid theme-primary" type="submit">Send message</button>
+        </div>
+        </form>
+    </main>
     
 </body>
 </html>
