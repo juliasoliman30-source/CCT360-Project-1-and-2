@@ -1,16 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Case Study</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Julia Soliman | Case Study</title>
   <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
   <script type="module" src="js/bootstrap.bundle.min.js"></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
 
@@ -45,27 +48,55 @@
     </nav>
   </header>
 
-  <main class="detail-layout">
-    <section class="detail-hero">
-      <h1>Steam Client Redesign Case Study</h1>
-      <p class="lead-text">A medium-fidelity prototype created in Figma for a redesigned Steam Client interface that addressed user pain points emerged from usability testing.</p>
+<main class="container py-9">
+    <section class="detail-hero" aria-labelledby="detailTitle">
+      <h1 id="detailTitle">Steam Client Redesign Case Study</h1>
+      <p class="lead-text">A medium-fidelity prototype created in Figma for a redesigned Steam Client interface that addressed user pain points that emerged from usability testing.</p>
     </section>
 
-    <section class="content-grid">
-      <article class="article-body">
+    <div class="row g-9">
+      <article class="col-12 md:col-8 article-body">
         <h2>Problem</h2>
         <p>As a group, we analyzed the existing Steam Client interface and identified several user pain points based on our own experience and a brief search of the client.</p>
-        <p>From there, we created two different usability tests to gain a greater consensus on what main pain points are. These included card sorts, tree tests, and watching a user utilize the client.</p>
-        <p>Users were unable to identify certain labels, could not accurately sort them into their proper categories, and expressed annoyance for redundancies.</p>
+        <div id="moreText" class="d-none">
+          <p>From there, we created two different usability tests to gain a greater consensus on what the main pain points are. These included card sorts, tree tests, and watching a user utilize the client.</p>
+          <p>Users were unable to identify certain labels, could not accurately sort them into their proper categories, and expressed annoyance for redundancies.</p>
+        </div>
+        <button type="button" class="btn-text theme-primary mb-7" id="readMoreBtn" aria-expanded="false" aria-controls="moreText">Read more</button>
 
-        <img src="images/steam prototype.png" alt="Steam Client interface" class="detail-image">
+        <img src="images/steam prototype.png" alt="Steam Client store page in the redesigned Figma prototype" class="detail-image img-fluid rounded">
 
         <h2>Solution</h2>
         <p>Through the testing, we discovered that Steam's Store page was largely cluttered, making it harder for people to easily find what they are looking for, outside of the search bar.</p>
-        <p>We also discovered that some of the terminology was not clear to new gamers, so we decided to include tool tips, descriptions, and more information for users</p>
-        <p>Thus, we created a responsive medium-fidelity prototype in Figma that addressed these concerns, and also added new features outside of the store page, such as making modifiable profile badges.</p>
+        <p>We also discovered that some of the terminology was not clear to new gamers, so we decided to include tool tips, descriptions, and more information for users.</p>
+        <p>Thus, we created a responsive medium-fidelity prototype in Figma that addressed these concerns, and also added new features outside of the store page, such as modifiable profile badges.</p>
 
-        <img src="images/steam user prototype.png" alt="Steam UserClient interface" class="detail-image">
+        <img src="images/steam user prototype.png" alt="Steam user profile page in the redesigned Figma prototype" class="detail-image img-fluid rounded">
+
+        <h2>Frequently asked questions</h2>
+        <div class="accordion">
+          <details class="accordion-item" name="faq" open>
+            <summary class="accordion-header">
+              How did the team test the existing client?
+              <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">We ran card sorts and tree tests, and we also watched a user work through the client.</div>
+          </details>
+          <details class="accordion-item" name="faq">
+            <summary class="accordion-header">
+              What was the biggest problem with the Store page?
+              <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">It was cluttered, so it was hard to find things without using the search bar.</div>
+          </details>
+          <details class="accordion-item" name="faq">
+            <summary class="accordion-header">
+              What new feature did the redesign add?
+              <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">Modifiable profile badges, so users can make their profile more unique to their tastes.</div>
+          </details>
+        </div>
 
         <h2>Results</h2>
         <ul class="outcomes">
@@ -75,28 +106,8 @@
         </ul>
       </article>
 
-      <aside class="meta-panel">
-        <h2>Project details</h2>
-        <dl>
-          <dt>Date</dt>
-          <dd>May to June 2025</dd>
-          <dt>Category</dt>
-          <dd>User Research + Design, Figma</dd>
-          <dt>Tools</dt>
-          <dd>
-            <ul class="tool-list">
-              <li>Figma</li>
-              <li>Adobe Photoshop</li>
-              <li>UX Research Methodology</li>
-            </ul>
-          </dd>
-          <dt>Client</dt>
-          <dd>Steam/CCT380</dd>
-          <dt>Team</dt>
-          <dd>Julia Soliman, Maryum Memon, Alishah Perdasi, Ariba Saleem</dd>
-        </dl>
-      </aside>
-    </section>
+      <aside class="col-12 md:col-4" aria-label="Project details" id="detailsCard"></aside>
+    </div>
   </main>
 
   <footer class="site-footer">

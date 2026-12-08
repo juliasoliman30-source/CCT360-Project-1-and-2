@@ -39,7 +39,7 @@ const items = [
     id: 4,
     title: "Personal Portfolio Website",
     category: "Web Development",
-    description: "This website. It started as a simple HTML and CSS portfolio for CCT360 and was rebuilt here with Bootstrap 6 and JavaScript.",
+    description: "I created this personal portfolio website to showcase my projects and skills. It is built with HTML, CSS, Bootstrap 6 and JavaScript.",
     image: "images/project-4.svg",
     imageAlt: "Placeholder image for the personal portfolio website",
     format: "Website",
@@ -49,61 +49,61 @@ const items = [
 
   {
     id: 5,
-    title: "Project 5 (placeholder)",
-    category: "Web Development",
-    description: "Replace this placeholder in js/data.js with another project from your studies.",
+    title: "Card Game: Kitchen Clash",
+    category: "Game Development",
+    description: "With my group, I created a physical card game called Kitchen Clash. It is a quick-paced, competitive card game where players battle to be the first to complete their recipe.",
     image: "images/project-5.svg",
     imageAlt: "Placeholder image for project 5",
-    format: "Add a format",
-    tools: "Add your tools",
+    format: "Card game",
+    tools: "Figma, Illustrator, Procreate",
     page: ""
   },
 
   {
     id: 6,
-    title: "Project 6 (placeholder)",
+    title: "Visual Novel: Mother's Daughter",
     category: "Game Development",
-    description: "Replace this placeholder in js/data.js with another project from your studies.",
+    description: "A visual novel group project exploring themes of family, identity, and coming-of-age. Players make choices that affect the story's outcome. I worked on the narrative and concepts. ",
     image: "images/project-6.svg",
     imageAlt: "Placeholder image for project 6",
-    format: "Add a format",
-    tools: "Add your tools",
+    format: "Visual novel",
+    tools: "Ren'Py, Illustrator, Procreate",
     page: ""
   },
 
   {
     id: 7,
-    title: "Project 7 (placeholder)",
-    category: "UX Design",
-    description: "Replace this placeholder in js/data.js with another project from your studies.",
+    title: "Immersive Unity Environment",
+    category: "Game Development",
+    description: "A first-person immersive environment created in Unity with assets made by me in Maya and premade assets. I focused on indexical storytelling through environmental design.",
     image: "images/project-7.svg",
     imageAlt: "Placeholder image for project 7",
-    format: "Add a format",
-    tools: "Add your tools",
+    format: "Unity game",
+    tools: "Unity, Maya, Adobe Photoshop, Adobe InDesign",
     page: ""
   },
 
   {
     id: 8,
-    title: "Project 8 (placeholder)",
+    title: "CCT360 Labs",
     category: "Web Development",
-    description: "Replace this placeholder in js/data.js with another project from your studies.",
+    description: "A collection of labs and exercises completed during the CCT360 course. They vary in difficulty and showcase my skills in HTML, CSS, JavaScript and Bootstrap 6.",
     image: "images/project-8.svg",
     imageAlt: "Placeholder image for project 8",
-    format: "Add a format",
-    tools: "Add your tools",
+    format: "Websites",
+    tools: "HTML, CSS, JavaScript, Bootstrap 6",
     page: ""
   },
 
   {
     id: 9,
-    title: "Project 9 (placeholder)",
-    category: "Web Development",
-    description: "Replace this placeholder in js/data.js with another project from your studies.",
+    title: "CCT382 Unity Third-Person Game",
+    category: "Game Development",
+    description: "A third-person game created in Unity for the CCT382 course. This project focused on rigging a third-person character, AI enemies that patrol and chase, and creating a simple level with a goal for the player to reach.",
     image: "images/project-9.svg",
     imageAlt: "Placeholder image for project 9",
-    format: "Add a format",
-    tools: "Add your tools",
+    format: "Unity game",
+    tools: "Unity, C#",
     page: ""
   }
 

@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Julia Soliman | Contact</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <script src="js/main.js" defer></script>
 </head>
 <body>
 
@@ -73,7 +75,10 @@
         </div>
         <div class="form-field col-12">
             <label for="contactMessage" class="form-label">Message</label>
-            <textarea class="form-control" id="contactMessage" name="message" rows="4"></textarea>
+            <textarea class="form-control" id="contactMessage" name="message" rows="4" maxlength="300" aria-describedby="messageHelp" required></textarea>
+            <div class="form-text" id="messageHelp">
+                <span id="charCount">0</span> / 300 characters
+            </div>
         </div>
         <div class="form-field col-12">
             <input type="checkbox" id="contactConsent" name="consent" class="check" required>
@@ -84,6 +89,15 @@
         </div>
         </form>
     </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Julia Soliman</p>
+        <ul class="social-links">
+        <li><a href="https://www.linkedin.com/in/julia-soliman-0a37a4255">LinkedIn</a></li>
+        <li><a href="https://github.com/juliasoliman30-source">GitHub</a></li>
+        <li><a href="mailto:julia.soliman@mail.utoronto.ca">Email</a></li>
+        </ul>
+    </footer>
     
 </body>
 </html>

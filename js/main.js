@@ -129,3 +129,12 @@ if (projectList) {
     }
   });
 }
+
+const message = document.querySelector("#contactMessage");
+const charCount = document.querySelector("#charCount");
+
+if (message) {
+  message.addEventListener("input", () => {
+    charCount.textContent = message.value.length;
+  });
+}
