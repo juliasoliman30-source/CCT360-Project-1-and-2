@@ -5,7 +5,7 @@
 }
 
 body {
-  font-family: Roboto, Arial, sans-serif;
+  font-family: 'Roboto', Arial, sans-serif;
   line-height: 1.6;
   color: #12152e;
   background-color: #f3f3ee;
@@ -24,7 +24,6 @@ a {
 }
 
 h1, h2, h3 {
-  font-family: Arial, sans-serif;
   line-height: 1.2;
 }
 
@@ -65,7 +64,6 @@ section {
   display: flex;
   align-items: center;
   gap: 10px;      
-  font-family: Arial, sans-serif;
   font-size: 22px;
   font-weight: bold;
   color: #12152e;
@@ -80,7 +78,6 @@ section {
 .nav-list {
   display: flex;
   gap: 20px;
-  font-family: Arial, sans-serif;
   font-size: 1.5rem;
 }
 
@@ -99,7 +96,6 @@ section {
   background-color: #93d8f6;
   color: #12152e;
   border: 2px solid #12152e;
-  font-family: Arial, sans-serif;
   font-weight: bold;
   text-decoration: none;
   border-radius: 10px;
@@ -226,7 +222,6 @@ section {
 }
 
 .meta-panel dt {
-  font-family: Arial, sans-serif;
   font-weight: bold;
 }
 
@@ -255,7 +250,6 @@ section {
   font-size: 1.5rem;
   border-top: 2px solid #12152e;
   text-align: center;
-  font-family: Arial, sans-serif;
   background-color: #93d8f6;
 
 }
