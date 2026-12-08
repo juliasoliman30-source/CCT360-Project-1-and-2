@@ -282,6 +282,10 @@ section {
   color: #f3f3ee;
 }
 
+[data-bs-theme="dark"] .card {
+  border: 2px solid #ffffff;
+}
+
 [data-bs-theme="dark"] .btn-outline.theme-primary,
 [data-bs-theme="dark"] .btn-text.theme-primary {
   color: #93d8f6;
