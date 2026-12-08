@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <script type="module" src="js/bootstrap.bundle.min.js"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +13,37 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
+
+    <header>
+        <nav class="navbar md:navbar-expand site-navbar" aria-label="Main">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/cute bunny.png" alt="light blue bunny hopping" class="logo">
+                    Julia Soliman
+                </a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerLabel">
+                <div class="drawer-header">
+                    <p class="drawer-title" id="navDrawerLabel">Menu</p>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body">
+                <ul class="nav navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="detail.html">Case Study</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-tools">
+                    <button type="button" class="btn-outline theme-primary" id="themeBtn" aria-pressed="false">Dark mode</button>
+                    <span aria-live="polite">Saved: <span class="badge theme-primary" id="savedCount">0</span></span>
+                </div>
+                </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
 
     <main class="container">
         <h1>Contact Julia</h1>

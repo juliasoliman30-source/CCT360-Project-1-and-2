@@ -11,74 +11,79 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
 
-  <header class="site-header">
-    <a class="brand" href="index.html">
-      <img src="images/cute bunny.png" alt="light blue bunny hopping" class="logo">
-      Julia Soliman
-    </a>
-
-    <nav>
-      <ul class="nav-list">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="detail.html">Case Study</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+  <header>
+    <nav class="navbar md:navbar-expand site-navbar" aria-label="Main">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/cute bunny.png" alt="light blue bunny hopping" class="logo">
+          Julia Soliman
+        </a>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerLabel">
+          <div class="drawer-header">
+            <p class="drawer-title" id="navDrawerLabel">Menu</p>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+          </div>
+          <div class="drawer-body">
+          <ul class="nav navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="detail.html">Case Study</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-tools">
+            <button type="button" class="btn-outline theme-primary" id="themeBtn" aria-pressed="false">Dark mode</button>
+            <span aria-live="polite">Saved: <span class="badge theme-primary" id="savedCount">0</span></span>
+          </div>
+          </div>
+        </dialog>
+      </div>
     </nav>
   </header>
 
-  <main>
-    <section class="hero-grid">
-      <div class="spotlight">
-        <h1>Game + Web Development, UX Design, and all things tech!</h1>
-        <p class="subtitle">Hi! I'm Julia Soliman. In this website, you will find a collection of some of my work throughout my undergraduate studies ranging from game development to web development/UX design.</p>
-        <a class="btn" href="detail.html">Read about the Steam Client Case Study</a>
-      </div>
+<main>
+    <section class="container py-9" aria-label="Introduction">
+      <div class="row g-7">
+        <div class="col-12 md:col-8">
+          <div class="spotlight h-100">
+            <h1>Game + Web Development, UX Design, and all things tech!</h1>
+            <p>Hi! I'm Julia Soliman. In this website, you will find a collection of some of my work throughout my undergraduate studies ranging from game development to web development/UX design.</p>
+            <a class="btn-solid theme-primary" href="detail.html">Read about the Steam Client Case Study</a>
+          </div>
+        </div>
 
-      <aside class="info-panel">
-        <h2>About Julia</h2>
-        <p>I am a fourth-year UTM student double majoring in CCIT + TCS. I am interested in the intersection of humans and technology. I hope to attend graduate school to further my studies in the field.</p>
-        <dl class="status-list">
-          <dt>Status</dt>
-          <dd class="open">Working on projects!</dd>
-          <dt>Email</dt>
-          <dd><a href="mailto:julia.soliman@mail.utoronto.ca">julia.soliman@mail.utoronto.ca</a></dd>
-        </dl>
-        <h3>Quick links</h3>
-        <ul class="quick-links">
-          <li><a href="#work-title">Selected work</a></li>
-          <li><a href="detail.html">Steam Client Case Study</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </aside>
+        <div class="col-12 md:col-4" id="aboutCard"></div>
+      </div>
     </section>
 
-    <h2 class="section-title">My Work</h2>
-    <section class="cards-gallery">
-      <article class="card">
-        <div class="media media--tide"></div>
-        <h3>Steam Client Redesign</h3>
-        <p>A group project for CCT380 that focused on redesigning the Steam Client interface faced based on user feedback in the format of card sorts, tree tests, and more usability testing.</p>
-        <a class="btn" href="detail.html">Learn more</a>
-      </article>
-
-      <article class="card">
-        <div class="media media--market"></div>
-        <h3>FPS Dungeon Minigame</h3>
-        <p>A group project developed for CCT270 in Unity using C#. This game used pre-made assets and focused on indexical storytelling in game environment and simple FPS mechanics.</p>
-        <a class="btn">Learn more</a>
-      </article>
-
-      <article class="card">
-        <div class="media media--salt"></div>
-        <h3>Toronto Concert Survival Guide Website</h3>
-        <p>A responsive medium-fidelity prototype made in Figma for a Toronto concert survival guide featuring tips for each Toronto venue and advice for new concertgoers.</p>
-        <a class="btn">Learn more</a>
-      </article>
+    <section class="container pb-9" aria-labelledby="work-title">
+      <h2 id="work-title" class="mb-7">My Work</h2>
+      <div class="row g-7" id="projectList"></div>
     </section>
   </main>
+
+  <dialog class="dialog" id="projectDialog" aria-labelledby="projectDialogTitle">
+    <div class="dialog-header">
+      <h2 class="dialog-title" id="projectDialogTitle">Project</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+    </div>
+    <div class="dialog-body">
+      <p id="projectDialogMeta"></p>
+      <p id="projectDialogText"></p>
+      <p id="projectDialogTools"></p>
+    </div>
+    <div class="dialog-footer">
+      <a class="btn-solid theme-primary" id="projectDialogLink" href="detail.html" hidden>Read the case study</a>
+      <button type="button" class="btn-outline theme-primary" data-bs-dismiss="dialog">Close</button>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <p>&copy; 2026 Julia Soliman</p>
@@ -88,5 +93,6 @@
       <li><a href="mailto:julia.soliman@mail.utoronto.ca">Email</a></li>
     </ul>
   </footer>
+  
 </body>
 </html>

@@ -14,17 +14,34 @@
 </head>
 <body>
 
-  <header class="site-header">
-    <a class="brand" href="index.html">
-      <img src="images/cute bunny.png" alt="light blue bunny hopping" class="logo">
-      Julia Soliman
-    </a>
-    <nav aria-label="Main">
-      <ul class="nav-list">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="detail.html">Case Study</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+  <header>
+    <nav class="navbar md:navbar-expand site-navbar" aria-label="Main">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/cute bunny.png" alt="light blue bunny hopping" class="logo">
+          Julia Soliman
+        </a>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerLabel">
+          <div class="drawer-header">
+            <p class="drawer-title" id="navDrawerLabel">Menu</p>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+          </div>
+          <div class="drawer-body">
+          <ul class="nav navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="detail.html">Case Study</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-tools">
+            <button type="button" class="btn-outline theme-primary" id="themeBtn" aria-pressed="false">Dark mode</button>
+            <span aria-live="polite">Saved: <span class="badge theme-primary" id="savedCount">0</span></span>
+          </div>
+          </div>
+        </dialog>
+      </div>
     </nav>
   </header>
 
