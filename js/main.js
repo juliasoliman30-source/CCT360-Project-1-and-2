@@ -36,7 +36,7 @@ const dialogText = document.querySelector("#projectDialogText");
 const dialogTools = document.querySelector("#projectDialogTools");
 const dialogLink = document.querySelector("#projectDialogLink");
 
-/* functions to generate html for cards */
+/* functions to generate html for cards in card gallery */
 function cardHTML(item) {
   return `
     <div class="col-12 md:col-6 lg:col-4">
@@ -61,6 +61,7 @@ function cardHTML(item) {
     </div>`;
 }
 
+/* function to generate html for about card */
 function aboutCardHTML(info) {
   return `
     <aside class="card info-panel h-100" aria-label="About Julia">
@@ -77,6 +78,7 @@ function aboutCardHTML(info) {
     </aside>`;
 }
 
+/* function to generate html for project details card */
 function detailsCardHTML(study) {
   return `
     <div class="card">
@@ -92,6 +94,8 @@ function detailsCardHTML(study) {
       </div>
     </div>`;
 }
+
+/* populate html elements with data from js/data.js */
 
 if (aboutCard) {
   aboutCard.innerHTML = aboutCardHTML(aboutInfo);
