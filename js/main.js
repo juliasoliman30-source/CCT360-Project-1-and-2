@@ -1,3 +1,5 @@
+
+/* dark mode toggle */
 const themeBtn = document.querySelector("#themeBtn");
 
 themeBtn.addEventListener("click", () => {
@@ -8,6 +10,7 @@ themeBtn.addEventListener("click", () => {
   themeBtn.setAttribute("aria-pressed", goDark);
 });
 
+/* read more toggle */
 const moreText = document.querySelector("#moreText");
 const readMoreBtn = document.querySelector("#readMoreBtn");
 
@@ -19,6 +22,7 @@ if (readMoreBtn) {
   });
 }
 
+/* grabbing all elements from html files */
 const projectList = document.querySelector("#projectList");
 const aboutCard = document.querySelector("#aboutCard");
 const detailsCard = document.querySelector("#detailsCard");
@@ -32,6 +36,7 @@ const dialogText = document.querySelector("#projectDialogText");
 const dialogTools = document.querySelector("#projectDialogTools");
 const dialogLink = document.querySelector("#projectDialogLink");
 
+/* functions to generate html for cards */
 function cardHTML(item) {
   return `
     <div class="col-12 md:col-6 lg:col-4">
@@ -99,6 +104,7 @@ if (detailsCard) {
 if (projectList) {
   projectList.innerHTML = items.map(cardHTML).join("");
 
+  /* event delegation for save and details buttons */
   projectList.addEventListener("click", event => {
     const saveBtn = event.target.closest(".save-btn");
     const detailsBtn = event.target.closest(".details-btn");
@@ -130,6 +136,7 @@ if (projectList) {
   });
 }
 
+/* contact form character count */
 const message = document.querySelector("#contactMessage");
 const charCount = document.querySelector("#charCount");
 

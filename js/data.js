@@ -1,3 +1,5 @@
+
+/* data used to populate the project cards, about card, and details card */
 const items = [
   {
     id: 1,
