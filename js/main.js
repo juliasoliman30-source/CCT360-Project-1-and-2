@@ -47,7 +47,7 @@ function cardHTML(item) {
             <span class="badge badge-subtle theme-primary">${item.category}</span>
             <span>${item.format}</span>
           </div>
-          <h3 class="card-title h5">${item.title}</h3>
+          <h3 class="h5">${item.title}</h3>
           <p>${item.description}</p>
           <div class="card-actions">
             <button type="button" class="btn-outline theme-primary details-btn"
